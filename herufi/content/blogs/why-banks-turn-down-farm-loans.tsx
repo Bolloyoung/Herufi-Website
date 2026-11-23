@@ -73,7 +73,7 @@ export default function WhyBanksTurnDownFarmLoans() {
         <p>A borrower can be entirely creditworthy and the loan can still be a bad deal for the bank. Separating those two ideas is the whole move.</p>
         <p>Expected losses vary by 0.4 percentage points across loan sizes. Costs vary by 15.5. A guarantee can only return the loss it covers, which at the bottom of the market is far smaller than the shortfall. And the biggest lender to farmers is the buyer, which solved the cost problem commercially rather than financially.</p>
         <p>One further finding belongs here, because the rest of the series leans on it. Split the need by what the money is for and the gap has a shape. Short term lending in Africa south of the Sahara is about 30 per cent met. Long term finance for irrigation, storage, processing and machinery is <strong>0.4 per cent met</strong>, at 0.1 billion dollars of supply against 27.1 billion of need. Short term money keeps the season going. Long term money makes the next season better. The publication sets that out in full.</p>
-        <p>So if the problem is not that these businesses are dangerous, what exactly is wrong with the money they have been offered? That is the subject of the next article.</p>
+        <p>So if the problem is not that these businesses are dangerous, what exactly is wrong with the money they have been offered? That is the question the companion piece on agricultural business models takes up.</p>
         <hr />
         <h2>Sources</h2>
         <p>Every figure in this article traces to one of these. The full bibliography, with page references and the notes on where sources disagree, is in SOURCES.md. The complete tables and the method are in the publication behind this piece.</p>
@@ -88,7 +88,7 @@ export default function WhyBanksTurnDownFarmLoans() {
         <h3>Earlier work in this programme</h3>
         <ul><li><Link href="/blogs/how-to-fill-africas-missing-middle">Filling the Missing Middle</Link></li><li><Link href="/blogs/why-african-startups-stall">The Broken Ladder</Link></li><li><Link href="/blogs/who-writes-the-cheques-african-vc">Who Is Actually Writing the Cheques</Link></li></ul>
         <hr />
-        <p><em>First of three pieces from the Agri Capital Matching research project. The data, model, notebooks and interactive figures are open, and every number cites the document it came from. This builds on earlier Herufi work, in particular <Link href="/blogs/how-to-fill-africas-missing-middle">Filling the Missing Middle</Link>, which first noted that agricultural technology had fallen below the reporting threshold of Africa&apos;s main venture funding report.</em></p>
+        <p><em>One of three pieces from the Agri Capital Matching research project, each written to be read on its own. The data, model, notebooks and interactive figures are open, and every number cites the document it came from. This builds on earlier Herufi work, in particular <Link href="/blogs/how-to-fill-africas-missing-middle">Filling the Missing Middle</Link>, which first noted that agricultural technology had fallen below the reporting threshold of Africa&apos;s main venture funding report.</em></p>
       </div>
       <Link className="nextcard" href="/blogs/good-business-wrong-money">
         <div>

@@ -18,7 +18,7 @@ export default function BrokenLadder2014Baseline() {
             <span className="brand">Herufi</span>
             <Link href="/publications">All publications →</Link>
           </div>
-          <p className="eyebrow">The African Startup Investment Trilogy · Report 1 of 3</p>
+          <p className="eyebrow">African Startup Investment Series &middot; Report 1 of 5</p>
           <h1>The Broken Ladder</h1>
           <p className="sub">A global baseline diagnosis of African startup investment. Evidence from 49,436 companies, with funding activity recorded to 2014.</p>
           <div className="byline">

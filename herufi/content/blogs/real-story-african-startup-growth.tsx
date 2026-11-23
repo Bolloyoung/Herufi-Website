@@ -37,7 +37,7 @@ export default function RealStoryAfricanStartupGrowth() {
         <p>Nigeria, Kenya, Egypt and South Africa, the so called Big Four, now take 82% of all funding. Concentration deepened rather than easing, and it deepens further as deals get larger. Kenya took the top spot in 2025 with $1.04 billion, up 72% in a year, which is more than Kenya had raised in its entire history to 2014.</p>
         <p>One more number belongs here. Startups led by female chief executives still receive about 2% of the money. After a decade in which almost everything else about this market was rebuilt, that figure did not move.</p>
         <h2>The scorecard: what individuals could fix got fixed</h2>
-        <p>The first report in this series drew seven lessons from the 2014 data. Grading them now produces a clean split.</p>
+        <p>A baseline study of this market, built on funding recorded to 2014, drew seven lessons from the data of the time. Grading them now produces a clean split.</p>
         <p>Three of the seven could be acted on by an individual investor deciding to do things differently: write bigger seed cheques, use real financing instruments instead of micro grants, and build a debt rail. All three happened.</p>
         <p>The other four need institutions that take years to build: Series A and B funds, a working market for acquisitions, a pipeline of companies able to list publicly, and genuine regional scale. Those are half built at best.</p>
         <p>So the bottleneck did not disappear. It moved up the ladder, from the first cheque to the second and third.</p>
@@ -54,7 +54,7 @@ export default function RealStoryAfricanStartupGrowth() {
         <span className="btn">Read the publication</span>
       </Link>
       <Link className="nextcard" href="/blogs/africa-2030-better-than-the-hype">
-        <div><span className="eyebrow forest">Next in the trilogy</span><h3>Africa 2030: The $5.5 Billion Story That Beats the Hype</h3></div>
+        <div><span className="eyebrow forest">Next in the series</span><h3>Africa 2030: The $5.5 Billion Story That Beats the Hype</h3></div>
         <span className="arrow">→</span>
       </Link>
       <div className="tags"><span className="tag">Startup Funding</span><span className="tag">Venture Capital</span><span className="tag">Exits</span><span className="tag">Debt Financing</span></div>

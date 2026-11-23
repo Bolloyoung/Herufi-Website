@@ -7,7 +7,7 @@ author: "Michael Omega"
 date: "2026-10-28"
 readingTime: "11 min read"
 pillar: "Venture Strategy and Capital Intelligence"
-tags: ["Agritech", "Venture Capital", "Working Capital", "Debt Financing"]
+tags: ["Agtech", "Venture Capital", "Working Capital", "Debt Financing"]
 publication: "agri-capital-matching-2026"
 ---
 
@@ -15,7 +15,7 @@ A company can be a good business and a bad investment at the same time, for the 
 
 Consider a maize processor with a 12 per cent margin, growing revenue 40 per cent a year, with contracts from two large buyers and a waiting list of farmers who want to supply it. It is an excellent borrower. It is a poor venture investment. Both are true at once, and neither is a judgement about the quality of the company.
 
-The previous article established that small farm loans fail on cost rather than on risk. That means the businesses are not uniquely dangerous. It leaves the obvious question unanswered.
+There is a reason to think the problem is not danger. Across 32,000 African agricultural loans, the expected credit loss barely moves with loan size while the cost of making the loan moves 39 times as much. Small farm loans fail on cost, not on creditworthiness. Which leaves the obvious question unanswered.
 
 **If these businesses are not dangerous, what exactly is wrong with the money they have been offered?** The short answer is that it did not match them. Five very different kinds of agricultural company have been handed broadly one kind of capital, and only one of the five was ever built to take it.
 
@@ -93,7 +93,7 @@ The danger now is the opposite mistake. The sector spent a decade offering equit
 
 Which leaves the question a donor actually has to answer. If the constraint is cost, and different businesses need different instruments, what would change if the money were spent that way?
 
-That is what the final article tests.
+What that would change, scenario by scenario, is the subject of the companion piece on donor allocation.
 
 ---
 
@@ -102,7 +102,7 @@ That is what the final article tests.
 Company cases are drawn from published reporting, listed here so every claim can be checked. The full bibliography is in [SOURCES.md](../SOURCES.md).
 
 **Funding totals**
-- Partech Partners, [2025 Africa Tech Venture Capital Report](https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report). Total funding, the debt share, and an alternative agritech equity figure.
+- Partech Partners, [2025 Africa Tech Venture Capital Report](https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report). Total funding, the debt share, and an alternative agtech equity figure.
 - Briter Bridges, State of Agtech Investment in Africa 2025, reported via [TechCabal](https://techcabal.com/2026/01/29/agritech-funding-in-africa-falls-to-168-million/) and [Techpoint Africa](https://techpoint.africa/insight/african-agtech-funding-landscape-2025/). 2023 is not disclosed.
 
 **iProcure**
@@ -140,4 +140,4 @@ Company cases are drawn from published reporting, listed here so every claim can
 
 ---
 
-*Second of three pieces from the Agri Capital Matching research project. Funding figures from Briter Bridges via Techpoint Africa and TechCabal, Partech's 2025 Africa Tech Venture Capital Report, and Aceli Africa's 2026 learning report. The five business models are the author's framework and describe typical balance sheets, not an assessment of any individual company.*
+*One of three pieces from the Agri Capital Matching research project, each written to be read on its own. Funding figures from Briter Bridges via Techpoint Africa and TechCabal, Partech's 2025 Africa Tech Venture Capital Report, and Aceli Africa's 2026 learning report. The five business models are the author's framework and describe typical balance sheets, not an assessment of any individual company.*

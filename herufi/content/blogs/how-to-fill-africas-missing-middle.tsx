@@ -15,8 +15,8 @@ export default function HowToFillAfricasMissingMiddle() {
       <div className="meta"><span>Michael Omega</span><span>25 July 2026</span><span>7 min read</span></div>
       <div className="prose">
         <p><em>The fifth report in the African Startup Investment series.</em></p>
-        <p>Four reports into this series, one problem refuses to move. African startups raise a first cheque and then run out of road.</p>
-        <p>Every one of those reports measured that gap. None of them asked the next question: what could actually fill it, and what would each option cost the people on both sides of the table.</p>
+        <p>One problem in African venture refuses to move. Startups raise a first cheque and then run out of road.</p>
+        <p>Out of every hundred that raise a seed round, four reach a Series A. Plenty of work has measured that gap. Less has asked the next question: what could actually fill it, and what would each option cost the people on both sides of the table.</p>
         <p>There are four candidates. All four already exist in Africa, and three of them already work. None is being used at anything close to the scale the gap requires, which turns out to be the whole story.</p>
         <h2>First, the size of the hole</h2>
         <p>Out of every hundred African startups that raise a seed round, only four went on to raise a Series A in the most recent cohort measured. Seven years ago that number was almost thirteen. The companies did not get worse. The money stopped following through.</p>

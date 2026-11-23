@@ -16,7 +16,7 @@ export default function ContinentHeading20262030() {
             <span className="brand">Herufi</span>
             <Link href="/publications">All publications →</Link>
           </div>
-          <p className="eyebrow">The African Startup Investment Trilogy · Report 3 of 3</p>
+          <p className="eyebrow">African Startup Investment Series &middot; Report 3 of 5</p>
           <h1>Where the Continent Is Heading</h1>
           <p className="sub">Validated scenarios for African startup funding, 2026 to 2030. Every variable, every assumption, every check.</p>
           <div className="byline">
@@ -45,7 +45,7 @@ export default function ContinentHeading20262030() {
           </div>
 
           <h2 className="sec"><span className="num">01</span>Introduction and background</h2>
-          <p>The trilogy closes by looking forward, with the humility the data demands. Report 1 diagnosed the 2014 ecosystem; Report 2 measured the 2014 to 2026 transformation. This report projects 2026 to 2030. The forecasting problem is unusually hard: the funding series has eleven annual observations containing a 3x boom and a 46% crash, both driven by global forces no African dataset could predict. The report therefore treats validation as the product, not a footnote: every projection survives (or is disciplined by) four independent checks before interpretation.</p>
+          <p>This report looks forward, with the humility the data demands. Earlier work in this programme diagnosed the 2014 ecosystem and measured what changed between 2014 and 2026. This one projects 2026 to 2030. The forecasting problem is unusually hard: the funding series has eleven annual observations containing a 3x boom and a 46% crash, both driven by global forces no African dataset could predict. The report therefore treats validation as the product, not a footnote: every projection survives (or is disciplined by) four independent checks before interpretation.</p>
           <p>Forecasts here are decision tools for investors, not predictions of fate. The deliverable is a set of bear, base and bull scenarios with explicit drivers, probabilities and monitoring indicators, so that a fund manager, DFI or policymaker can position for the base case while knowing exactly which signals would announce the alternatives.</p>
 
           <h2 className="sec"><span className="num">02</span>Objectives</h2>
@@ -57,7 +57,7 @@ export default function ContinentHeading20262030() {
           <h3 className="sub">3.2 Methods</h3>
           <p>Three methods are combined, each compensating for the others&apos; weaknesses. (1) Backtesting: three candidate models, log linear trend, damped CAGR and naive last value, are trained on 2015 to 2022 and scored on their 2023 to 2025 predictions. (2) Monte Carlo bootstrap: 10,000 five year paths are simulated by resampling observed year on year log growth rates, preserving the boom and bust asymmetry and yielding probability bands rather than a single line. (3) Scenario construction: bear, base and bull narratives with explicit drivers are located inside the Monte Carlo distribution so they inherit statistical discipline. Component variables with too few observations for any model (unicorn arrivals, gender share) use transparent scenario logic instead of spurious curve fitting.</p>
           <h3 className="sub">3.3 Data protection</h3>
-          <p>As throughout the trilogy, no personal data is processed. All inputs are aggregate market statistics from published reports; the full ethics statement appears in Annexure C.</p>
+          <p>As throughout the series, no personal data is processed. All inputs are aggregate market statistics from published reports; the full ethics statement appears in Annexure C.</p>
 
           <h2 className="sec"><span className="num">04</span>Findings and analysis</h2>
           <p>All modelling and analysis in this section was designed and conducted by Michael Omega. The companion notebook (African_Startups_Forecast_2026_2030.ipynb) reproduces every simulation with fixed random seeds.</p>
@@ -86,7 +86,7 @@ export default function ContinentHeading20262030() {
           <p>Two structural sanity checks support the base to bull range without supporting the moonshot. First, global share: a $5.5 billion Africa against a global venture market of roughly $350 to $450 billion implies about 1.4% of global VC by 2030, versus roughly 1% today, a modest, credible share gain for a continent holding 18% of world population. Second, the Southeast Asia analogue: SEA went from about $1 billion (2015) to $8 to $12 billion (2021 and 2022) before resetting to $4 to $8 billion; the base case puts Africa in 2030 where SEA sat around 2019 and 2020, consistent with the roughly seven year lag observed on every other metric (unicorns, exits, debt). Demand side projections, GSMA&apos;s mobile economy path to $290 billion of GDP contribution by 2030 and fintech revenue projections of $47 to $65 billion, argue against the bear case persisting, but the capital market plumbing (the deal count canary) could deliver it anyway.</p>
 
           <h2 className="sec"><span className="num">05</span>Discussion</h2>
-          <p>The master table condenses the trilogy&apos;s forward view into one page. Table 1 lists every variable with its latest actual and its 2030 bear, base and bull values, with the method noted. Read as a whole, it describes an ecosystem whose composition keeps maturing faster than its size: even in the bear case, exits keep rising and debt remains structural; even in the bull case, funding stays around 2% to 3% of global VC.</p>
+          <p>The master table condenses the series&apos; forward view into one page. Table 1 lists every variable with its latest actual and its 2030 bear, base and bull values, with the method noted. Read as a whole, it describes an ecosystem whose composition keeps maturing faster than its size: even in the bear case, exits keep rising and debt remains structural; even in the bull case, funding stays around 2% to 3% of global VC.</p>
           <div className="tblwrap">
             <p className="tblcap">Table 1: Master forecast, every tracked variable, latest actual to 2030 scenarios.</p>
             <table>
@@ -137,7 +137,7 @@ export default function ContinentHeading20262030() {
           </ul>
 
           <h2 className="sec"><span className="num">08</span>Conclusion</h2>
-          <p className="lede">So what does 2030 look like? A market twice today&apos;s size, producing its own buyers, its own credit and, finally, its own liquidity. The trilogy began with 194 companies and a broken ladder; it ends with a validated projection of a $5.5 billion annual market with 175 exits a year and 15 unicorns by 2030. The moonshot numbers in circulation do not survive validation and they are not needed: an African venture market that doubles while installing exits, credit and local capital is a better investment environment than one that quintuples on imported liquidity and collapses again. The continent is heading somewhere unglamorous and valuable, toward a functioning capital market. Investors who understand that trajectory and monitor the six indicators that could bend it are the ones the 2030 retrospective will call early.</p>
+          <p className="lede">So what does 2030 look like? A market twice today&apos;s size, producing its own buyers, its own credit and, finally, its own liquidity. This research began with 194 companies and a broken ladder; it arrives at a validated projection of a $5.5 billion annual market with 175 exits a year and 15 unicorns by 2030. The moonshot numbers in circulation do not survive validation and they are not needed: an African venture market that doubles while installing exits, credit and local capital is a better investment environment than one that quintuples on imported liquidity and collapses again. The continent is heading somewhere unglamorous and valuable, toward a functioning capital market. Investors who understand that trajectory and monitor the six indicators that could bend it are the ones the 2030 retrospective will call early.</p>
 
           <h2 className="sec"><span className="num">A</span>Annexure A: Model specifications</h2>
           <p><b>Backtest.</b> Candidates: log linear OLS on log(funding); damped CAGR (last value grown at half the 2015 to 2022 geometric mean rate); naive last value. Training window 2015 to 2022; test window 2023 to 2025; metric: mean absolute percentage error (MAPE). Results: 357% / 167% / 70% respectively.</p>

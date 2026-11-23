@@ -15,7 +15,7 @@ export default function FrontierToMarket20142026() {
             <span className="brand">Herufi</span>
             <Link href="/publications">All publications →</Link>
           </div>
-          <p className="eyebrow">The African Startup Investment Trilogy · Report 2 of 3</p>
+          <p className="eyebrow">African Startup Investment Series &middot; Report 2 of 5</p>
           <h1>From Frontier to Market</h1>
           <p className="sub">How African startup funding transformed between 2014 and 2026. A source linked reality check of the 2014 lessons.</p>
           <div className="byline">
@@ -43,7 +43,7 @@ export default function FrontierToMarket20142026() {
           </div>
 
           <h2 className="sec"><span className="num">01</span>Introduction and background</h2>
-          <p>Report 1 ended with a diagnosis and seven recommendations; this report asks the only question that matters next: what actually happened? A diagnosis made on 2014 data is only useful if tested against the subsequent record. Between 2014 and 2026 the African ecosystem lived through an emergence phase, a global liquidity boom, a brutal correction and a recovery. That period constitutes a natural experiment on the 2014 lessons and this report scores each of them against published evidence, with every figure source linked.</p>
+          <p>A baseline study of this market, built on funding recorded to 2014, ended with a diagnosis and seven recommendations. Its finding was that African startups were funded quickly but thinly, and that the binding constraint was the size and shape of the money rather than the talent or the sectors. This report asks the only question that matters next: what actually happened? A diagnosis made on 2014 data is only useful if tested against the subsequent record. Between 2014 and 2026 the African ecosystem lived through an emergence phase, a global liquidity boom, a brutal correction and a recovery. That period constitutes a natural experiment on the 2014 lessons and this report scores each of them against published evidence, with every figure source linked.</p>
           <p>The comparison also serves a practical investor need: separating structural progress from cyclical noise. Headlines about African tech oscillate between euphoria (record year) and despair (funding collapse). By anchoring on structural metrics, graduation rates, instrument mix, exit counts, concentration, this report shows which changes are durable market plumbing and which are tides that came in with global liquidity and went out with it.</p>
 
           <h2 className="sec"><span className="num">02</span>Objectives</h2>

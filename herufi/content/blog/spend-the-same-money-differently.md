@@ -13,7 +13,7 @@ publication: "agri-capital-matching-2026"
 
 The research built this model to prove something. The model refused.
 
-The first two articles established that small farm loans fail on cost rather than risk, and that different agricultural businesses need different instruments. The obvious next step was to show that a donor spending a fixed budget on the cost of lending, rather than on covering credit losses, would produce more lending. That prediction called for a clean result. The model produced a flat one: holding the budget constant and switching what it buys moves total lending by less than 1 per cent, and in the wrong direction.
+Two findings set this up. Across 32,000 African agricultural loans, the cost of making a loan varies 39 times more than the risk of losing it, so small farm loans fail on cost rather than on creditworthiness. And agricultural businesses differ so much in what they own that no single instrument fits them all. The obvious next step was to show that a donor spending a fixed budget on the cost of lending, rather than on covering credit losses, would produce more lending. That prediction called for a clean result. The model produced a flat one: holding the budget constant and switching what it buys moves total lending by less than 1 per cent, and in the wrong direction.
 
 That null result turned out to be more useful than the finding the research went looking for. The reason is structural rather than accidental, and it points at something the sector systematically fails to measure.
 
@@ -197,4 +197,4 @@ The model, the data and the notebooks are open, so every scenario value can be r
 
 ---
 
-*Final of three pieces from the Agri Capital Matching research project. All scenario values are model outputs under stated assumptions, not forecasts. The model, data, notebooks, interactive figures and every source are open. Method adapted from Convergence's State of Blended Finance 2026; lending economics from Aceli Africa; gap estimates from ISF Advisors.*
+*One of three pieces from the Agri Capital Matching research project, each written to be read on its own. All scenario values are model outputs under stated assumptions, not forecasts. The model, data, notebooks, interactive figures and every source are open. Method adapted from Convergence's State of Blended Finance 2026; lending economics from Aceli Africa; gap estimates from ISF Advisors.*

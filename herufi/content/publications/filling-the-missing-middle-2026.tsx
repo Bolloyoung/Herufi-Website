@@ -20,7 +20,7 @@ export default function FillingTheMissingMiddle2026() {
             <span className="brand">Herufi</span>
             <Link href="/publications">All publications →</Link>
           </div>
-          <p className="eyebrow">African Startup Investment Series · Report 5</p>
+          <p className="eyebrow">African Startup Investment Series · Report 5 of 5</p>
           <h1>Filling the Missing Middle</h1>
           <p className="sub">Return math for Africa&apos;s Series A and B gap. Four financing mechanisms already operating on the continent, priced instrument by instrument, and sized against the gap they would have to close.</p>
           <div className="byline">

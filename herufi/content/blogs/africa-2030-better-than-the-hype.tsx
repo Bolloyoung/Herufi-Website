@@ -48,7 +48,7 @@ export default function Africa2030BetterThanTheHype() {
         <span className="btn">Read the publication</span>
       </Link>
       <Link className="nextcard" href="/publications">
-        <div><span className="eyebrow forest">Next in the trilogy</span><h3>Read the full trilogy: three source linked reports in Publications</h3></div>
+        <div><span className="eyebrow forest">Next in the series</span><h3>Read the full series: five source linked reports in Publications</h3></div>
         <span className="arrow">→</span>
       </Link>
       <div className="tags"><span className="tag">Forecasting</span><span className="tag">Venture Capital</span><span className="tag">Scenarios</span><span className="tag">Exits</span></div>

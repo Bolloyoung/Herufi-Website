@@ -120,7 +120,7 @@ export const publications: Publication[] = [
     date: '2026',
     format: 'HTML',
     fileUrl: '/publications/matching-business-to-instrument-2026',
-    tags: ['Agritech', 'Venture Capital', 'Working Capital', 'Blended Finance'],
+    tags: ['Agtech', 'Venture Capital', 'Working Capital', 'Blended Finance'],
     series: 'agricultural-capital',
   },
   {

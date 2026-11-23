@@ -24,7 +24,7 @@ export default function WritingTheCheques2026() {
             <span className="brand">Herufi</span>
             <Link href="/publications">All publications →</Link>
           </div>
-          <p className="eyebrow">African Startup Investment Series · Report 4</p>
+          <p className="eyebrow">African Startup Investment Series · Report 4 of 5</p>
           <h1>Who Is Actually Writing the Cheques</h1>
           <p className="sub">African VC&apos;s capital supply layer and portfolio construction. Where the money behind the money comes from in 2026, and how a fund manager or LP should size a portfolio against it.</p>
           <div className="byline">

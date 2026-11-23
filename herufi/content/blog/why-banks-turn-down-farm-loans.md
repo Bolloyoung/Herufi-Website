@@ -103,7 +103,7 @@ Expected losses vary by 0.4 percentage points across loan sizes. Costs vary by 1
 
 One further finding belongs here, because the rest of the series leans on it. Split the need by what the money is for and the gap has a shape. Short term lending in Africa south of the Sahara is about 30 per cent met. Long term finance for irrigation, storage, processing and machinery is **0.4 per cent met**, at 0.1 billion dollars of supply against 27.1 billion of need. Short term money keeps the season going. Long term money makes the next season better. The publication sets that out in full.
 
-So if the problem is not that these businesses are dangerous, what exactly is wrong with the money they have been offered? That is the subject of the next article.
+So if the problem is not that these businesses are dangerous, what exactly is wrong with the money they have been offered? That is the question the companion piece on agricultural business models takes up.
 
 ---
 
@@ -132,4 +132,4 @@ Every figure in this article traces to one of these. The full bibliography, with
 
 ---
 
-*First of three pieces from the Agri Capital Matching research project. The data, model, notebooks and interactive figures are open, and every number cites the document it came from. This builds on earlier Herufi work, in particular [Filling the Missing Middle](https://herufi.org/blogs/how-to-fill-africas-missing-middle), which first noted that agricultural technology had fallen below the reporting threshold of Africa's main venture funding report.*
+*One of three pieces from the Agri Capital Matching research project, each written to be read on its own. The data, model, notebooks and interactive figures are open, and every number cites the document it came from. This builds on earlier Herufi work, in particular [Filling the Missing Middle](https://herufi.org/blogs/how-to-fill-africas-missing-middle), which first noted that agricultural technology had fallen below the reporting threshold of Africa's main venture funding report.*

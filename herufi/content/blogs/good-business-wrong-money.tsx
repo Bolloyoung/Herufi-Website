@@ -15,7 +15,7 @@ export default function GoodBusinessWrongMoney() {
       <div className="prose">
         <p>A company can be a good business and a bad investment at the same time, for the same investor. That is not a paradox, and it is not a polite way of saying the company is mediocre. It is the single most useful idea in African agricultural finance, and a decade of disappointment in the sector comes from missing it.</p>
         <p>Consider a maize processor with a 12 per cent margin, growing revenue 40 per cent a year, with contracts from two large buyers and a waiting list of farmers who want to supply it. It is an excellent borrower. It is a poor venture investment. Both are true at once, and neither is a judgement about the quality of the company.</p>
-        <p>The previous article established that small farm loans fail on cost rather than on risk. That means the businesses are not uniquely dangerous. It leaves the obvious question unanswered.</p>
+        <p>There is a reason to think the problem is not danger. Across 32,000 African agricultural loans, the expected credit loss barely moves with loan size while the cost of making the loan moves 39 times as much. Small farm loans fail on cost, not on creditworthiness. Which leaves the obvious question unanswered.</p>
         <p><strong>If these businesses are not dangerous, what exactly is wrong with the money they have been offered?</strong> The short answer is that it did not match them. Five very different kinds of agricultural company have been handed broadly one kind of capital, and only one of the five was ever built to take it.</p>
         <hr />
         <h2>Equity left agricultural technology faster than it left anything else</h2>
@@ -58,12 +58,12 @@ export default function GoodBusinessWrongMoney() {
         <p>One part of it deserves more attention than it gets. Aceli expected international impact investors to do about half the lending. They did almost none of it. Of its 55 partner lenders, 45 are African institutions, and they made 96 per cent of the loans in local currency. A local bank holds two things offshore capital cannot manufacture: branches near the farms, and deposits in the currency the farms earn.</p>
         <p>The danger now is the opposite mistake. The sector spent a decade offering equity to businesses that needed working capital. It could spend the next decade offering working capital to businesses that need patient money for irrigation, storage and processing. That is the 27 billion dollar layer that is 99.6 per cent unserved, and no revolving trade line will ever reach it.</p>
         <p>Which leaves the question a donor actually has to answer. If the constraint is cost, and different businesses need different instruments, what would change if the money were spent that way?</p>
-        <p>That is what the final article tests.</p>
+        <p>What that would change, scenario by scenario, is the subject of the companion piece on donor allocation.</p>
         <hr />
         <h2>Sources</h2>
         <p>Company cases are drawn from published reporting, listed here so every claim can be checked. The full bibliography is in SOURCES.md.</p>
         <h3>Funding totals</h3>
-        <ul><li>Partech Partners, <a href="https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report" target="_blank" rel="noopener noreferrer">2025 Africa Tech Venture Capital Report</a>. Total funding, the debt share, and an alternative agritech equity figure.</li><li>Briter Bridges, State of Agtech Investment in Africa 2025, reported via <a href="https://techcabal.com/2026/01/29/agritech-funding-in-africa-falls-to-168-million/" target="_blank" rel="noopener noreferrer">TechCabal</a> and <a href="https://techpoint.africa/insight/african-agtech-funding-landscape-2025/" target="_blank" rel="noopener noreferrer">Techpoint Africa</a>. 2023 is not disclosed.</li></ul>
+        <ul><li>Partech Partners, <a href="https://partechpartners.com/africa-reports/2025-africa-tech-venture-capital-report" target="_blank" rel="noopener noreferrer">2025 Africa Tech Venture Capital Report</a>. Total funding, the debt share, and an alternative agtech equity figure.</li><li>Briter Bridges, State of Agtech Investment in Africa 2025, reported via <a href="https://techcabal.com/2026/01/29/agritech-funding-in-africa-falls-to-168-million/" target="_blank" rel="noopener noreferrer">TechCabal</a> and <a href="https://techpoint.africa/insight/african-agtech-funding-landscape-2025/" target="_blank" rel="noopener noreferrer">Techpoint Africa</a>. 2023 is not disclosed.</li></ul>
         <h3>iProcure</h3>
         <ul><li>TechCabal, <a href="https://techcabal.com/2024/05/02/iprocure-under-administration/" target="_blank" rel="noopener noreferrer">Kenyan agritech startup iProcure enters administration</a>, 2 May 2024.</li><li>ImpactAlpha, <a href="https://impactalpha.com/kenyas-iprocure-used-by-1-million-farmers-may-be-next-african-startup-casualty-amid-funding-crunch/" target="_blank" rel="noopener noreferrer">Kenya&apos;s iProcure, used by a million farmers, is the latest African funding crunch casualty</a>, 2024. Totals differ slightly across outlets.</li></ul>
         <h3>Twiga Foods</h3>
@@ -81,7 +81,7 @@ export default function GoodBusinessWrongMoney() {
         <h3>Earlier work in this programme</h3>
         <ul><li><Link href="/blogs/who-writes-the-cheques-african-vc">Who Is Actually Writing the Cheques</Link></li><li><Link href="/blogs/how-to-fill-africas-missing-middle">Filling the Missing Middle</Link></li></ul>
         <hr />
-        <p><em>Second of three pieces from the Agri Capital Matching research project. Funding figures from Briter Bridges via Techpoint Africa and TechCabal, Partech&apos;s 2025 Africa Tech Venture Capital Report, and Aceli Africa&apos;s 2026 learning report. The five business models are the author&apos;s framework and describe typical balance sheets, not an assessment of any individual company.</em></p>
+        <p><em>One of three pieces from the Agri Capital Matching research project, each written to be read on its own. Funding figures from Briter Bridges via Techpoint Africa and TechCabal, Partech&apos;s 2025 Africa Tech Venture Capital Report, and Aceli Africa&apos;s 2026 learning report. The five business models are the author&apos;s framework and describe typical balance sheets, not an assessment of any individual company.</em></p>
       </div>
       <Link className="nextcard" href="/blogs/spend-the-same-money-differently">
         <div>
@@ -96,7 +96,7 @@ export default function GoodBusinessWrongMoney() {
         <p>Report 2 of the Agricultural Capital series. The five archetypes, the documented case behind each one, the leverage and additionality trade off, and every source.</p>
         <span className="btn">Read the publication</span>
       </Link>
-      <div className="tags"><span className="tag">Agritech</span><span className="tag">Venture Capital</span><span className="tag">Working Capital</span><span className="tag">Debt Financing</span></div>
+      <div className="tags"><span className="tag">Agtech</span><span className="tag">Venture Capital</span><span className="tag">Working Capital</span><span className="tag">Debt Financing</span></div>
     </article>
   )
 }

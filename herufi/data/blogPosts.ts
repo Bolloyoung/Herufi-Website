@@ -129,7 +129,7 @@ export const blogPosts: BlogPost[] = [
     date: '2026-10-28',
     readingTime: '11 min read',
     fileUrl: '/blogs/good-business-wrong-money',
-    tags: ['Agritech', 'Venture Capital', 'Working Capital', 'Debt Financing'],
+    tags: ['Agtech', 'Venture Capital', 'Working Capital', 'Debt Financing'],
     publication: 'matching-business-to-instrument-2026',
     series: 'agricultural-capital',
   },

@@ -48,7 +48,7 @@ export default function WhyAfricanStartupsStall() {
         <span className="btn">Read the publication</span>
       </Link>
       <Link className="nextcard" href="/blogs/real-story-african-startup-growth">
-        <div><span className="eyebrow forest">Next in the trilogy</span><h3>African Startups Raise 10x More Than a Decade Ago. That Is Not the Real Story.</h3></div>
+        <div><span className="eyebrow forest">Next in the series</span><h3>African Startups Raise 10x More Than a Decade Ago. That Is Not the Real Story.</h3></div>
         <span className="arrow">→</span>
       </Link>
       <div className="tags"><span className="tag">Startup Funding</span><span className="tag">Venture Capital</span><span className="tag">Seed Stage</span><span className="tag">Africa</span></div>

@@ -32,15 +32,17 @@ CROSS_REFS = [
      "The standard explanation for the gap is risk. The rest of this report tests it."),
     ("The case recurs in Section 2.4 on currency matching and in Section 3.7 on what the "
      "Constrained scenario actually contains.",
-     "The case recurs in Report 2 of this series, on currency matching, and in Report 3, on "
-     "what the Constrained scenario actually contains."),
+     "The same event lands twice more in this research: on a borrower earning shillings "
+     "against a dollar loan, and on what a constrained funding scenario actually "
+     "contains."),
     ("That is the origination cost advantage identified in 1.3, solved commercially rather "
      "than financially.",
      "That is the origination cost advantage identified in Section 1.3, solved commercially "
      "rather than financially."),
     ("Section 1.5 established the mechanism; this quantifies it.",
-     "Report 1 of this series established the mechanism in its Section 1.5; this quantifies "
-     "it."),
+     "The mechanism is that agriculture competes for a bank balance sheet against "
+     "government paper, so every rise in what a government pays to borrow widens the gap a "
+     "subsidy must close. This quantifies it."),
 ]
 
 
@@ -167,11 +169,11 @@ def reports(doc):
                       f("The gap has a tenor shape", 3),
                       f("largest financier of smallholder agriculture is the buyer", 4)],
             closing=[
-                "<p><strong>What follows from this.</strong> Report 2 takes the cost "
-                "structure established here and asks what kind of capital fits an "
-                "agricultural balance sheet. Report 3 models what changes when a fixed "
-                "concessional budget is spent on the cost of lending rather than on cover "
-                "against losses.</p>",
+                "<p><strong>Two questions follow.</strong> Given this cost structure, what "
+                "kind of capital actually fits an agricultural business? And what changes if "
+                "a fixed concessional budget is spent on the cost of lending rather than on "
+                "cover against losses? The companion reports in this series take each in "
+                "turn, and each can be read on its own.</p>",
             ],
             body=[doc["part1"]],
             method=[
@@ -218,7 +220,7 @@ def reports(doc):
             stats=[
                 ("", "1 of 5", "Agricultural business archetypes with the economics venture "
                                "equity requires"),
-                ("gold", "76%", "Fall in African agritech equity from its 2022 peak, while "
+                ("gold", "76%", "Fall in African agtech equity from its 2022 peak, while "
                                 "debt reached 41 per cent of all African technology funding"),
                 ("dark", "29x / 8%", "Leverage on the largest loans against the share of "
                                      "borrowers there who have never held a formal loan"),
@@ -226,10 +228,11 @@ def reports(doc):
                                     "enterprises owned by men over 35"),
             ],
             opening=[
-                "<p>Report 1 of this series established that the binding constraint at the "
-                "bottom of the agricultural lending market is the cost of making a loan "
-                "rather than the risk of losing it. This report asks the question that "
-                "follows. Given that cost structure, what kind of capital fits an "
+                "<p>Across 32,000 African agricultural loans, expected credit loss barely "
+                "moves with loan size while the cost of making the loan moves 39 times as "
+                "much. The binding constraint at the bottom of this market is therefore the "
+                "cost of lending, not the risk of losing the money. Which raises the question "
+                "this report answers. Given that cost structure, what kind of capital fits an "
                 "agricultural business, and what is it usually offered instead?</p>",
                 "<p><strong>The capital that is most available fits the part of the sector "
                 "that matters least for the outcome the sector says it wants.</strong> Of the "
@@ -237,7 +240,7 @@ def reports(doc):
                 "economics. It is also the smallest part of the sector by revenue and the "
                 "most indirectly connected to farmer incomes.</p>",
             ],
-            findings=[f("Agritech equity fell about 76 per cent", 1),
+            findings=[f("Agtech equity fell about 76 per cent", 1),
                       f("Leverage and additionality are the same fact", 2),
                       f("Women and young borrowers are the better credit", 3),
                       "<p>4. <strong>Part of the constraint is a shortage of structurers "
@@ -247,9 +250,10 @@ def reports(doc):
                       "firsts of their kind. A balance sheet with nobody able to build its "
                       "instrument takes the instrument already on the shelf.</p>"],
             closing=[
-                "<p><strong>What follows from this.</strong> Report 3 holds the concessional "
-                "budget fixed and models what happens to volume and to reach when it is "
-                "reallocated from cover against credit losses to the cost of origination.</p>",
+                "<p><strong>What follows from this.</strong> One question remains. Holding a "
+                "concessional budget fixed, what happens to volume and to reach when it is "
+                "spent on the cost of origination rather than on cover against credit losses? "
+                "The companion report in this series models exactly that.</p>",
             ],
             body=[doc["part2"]],
             method=[
@@ -276,7 +280,7 @@ def reports(doc):
                 "perform.</p>",
             ],
             falsify=_pick(doc["falsify"], [
-                "A sharp recovery in agritech equity returns",
+                "A sharp recovery in agtech equity returns",
             ], "falsify") + [
                 "An agricultural processor or input distributor delivering venture scale "
                 "equity returns, which would mean the balance sheet reading here is wrong.",
@@ -329,11 +333,12 @@ def reports(doc):
                                    "macro environment, in the same downside scenario"),
             ],
             opening=[
-                "<p>Reports 1 and 2 of this series established the cost structure of "
-                "agricultural lending and the mismatch between agricultural balance sheets "
-                "and the instruments offered to them. This report holds the concessional "
-                "budget fixed and asks what changes when that budget is spent "
-                "differently.</p>",
+                "<p>Two findings set this up. Across 32,000 African agricultural loans, the "
+                "cost of making a loan varies 39 times more than the risk of losing it, so "
+                "small farm loans fail on cost rather than on creditworthiness. And "
+                "agricultural businesses differ so much in what they own that no single "
+                "instrument fits them all. This report holds a concessional budget fixed and "
+                "asks what changes when it is spent differently.</p>",
                 "<p><strong>The model is structural rather than statistical, by "
                 "necessity.</strong> No public deal level database exists for African "
                 "agricultural finance. Rather than fit an equation to absent data, this model "
